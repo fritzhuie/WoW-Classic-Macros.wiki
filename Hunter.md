@@ -1,0 +1,1 @@
+# WoW Classic Hunter Macros
